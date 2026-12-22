@@ -6,7 +6,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.stage.Stage;
 import reazionecatena_jfx.reazionecatena_jfx.GameConnectionHandler;
-import reazionecatena_jfx.reazionecatena_jfx.HelloApplication;
+import reazionecatena_jfx.reazionecatena_jfx.ReazioneCatenaApplication;
 import reazionecatena_jfx.reazionecatena_jfx.NetworkListener;
 import reazionecatena_jfx.reazionecatena_jfx.NetworkMessage;
 import reazionecatena_jfx.reazionecatena_jfx.PeerInfo;
@@ -91,7 +91,7 @@ public class SceneManager implements NetworkListener {
 
     private FXMLLoader load(String fxml) {
         try {
-            FXMLLoader loader = new FXMLLoader(HelloApplication.class.getResource(fxml));
+            FXMLLoader loader = new FXMLLoader(ReazioneCatenaApplication.class.getResource(fxml));
             Parent root = loader.load();
             if (stage.getScene() == null) {
                 stage.setScene(new Scene(root, 520, 680));
