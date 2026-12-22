@@ -1,0 +1,12 @@
+[
+  {"id": 1, "parole": ["CARTA", "CREDITO", "BANCA", "CONTO", "ROVESCIA", "MEDAGLIA", "ORO"]},
+  {"id": 2, "parole": ["SOLE", "LUNA", "MIELE", "APE", "REGINA", "CORONA", "ALLORO"]},
+  {"id": 3, "parole": ["ACQUA", "FUOCO", "CAMINO", "FUMO", "SIGARO", "CUBA", "ISOLA"]},
+  {"id": 4, "parole": ["CANE", "GUINZAGLIO", "COLLARE", "PERLE", "OSTRICA", "MARE", "ONDA"]},
+  {"id": 5, "parole": ["TRENO", "BINARIO", "STAZIONE", "RADIO", "ONDA", "SURF", "TAVOLA"]},
+  {"id": 6, "parole": ["LIBRO", "PAGINA", "GIALLO", "LIMONE", "SPREMUTA", "ARANCIA", "MECCANICA"]},
+  {"id": 7, "parole": ["CHIAVE", "VIOLINO", "CORDA", "NODO", "CRAVATTA", "CAMICIA", "FORZA"]},
+  {"id": 8, "parole": ["NEVE", "SCI", "DISCESA", "SALITA", "MONTAGNA", "BAITA", "LEGNO"]},
+  {"id": 9, "parole": ["PANE", "FARINA", "SACCO", "LETTO", "FIUME", "PONTE", "LEVATOIO"]},
+  {"id": 10, "parole": ["CAMPO", "CALCIO", "RIGORE", "INVERNO", "FREDDO", "BRIVIDO", "PAURA"]}
+]

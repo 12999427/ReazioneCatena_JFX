@@ -48,8 +48,8 @@ public class GameConnectionHandler {
         while (serverRunning) {
             try {
                 Socket incoming = serverSocket.accept();
-                if (matchActive) {
-                    // Se siamo già in partita, rifiuta automaticamente
+                if (matchActive || (activeSocket != null && !activeSocket.isClosed())) {
+                    // Se siamo già in partita o con un invito in corso, rifiuta automaticamente
                     incoming.close();
                     continue;
                 }
@@ -62,9 +62,14 @@ public class GameConnectionHandler {
                     String challengerIp = incoming.getInetAddress().getHostAddress();
                     // Chiede all'utente tramite UI JavaFX se vuole accettare
                     Platform.runLater(() -> listener.onInviteReceived(opponentNickname, challengerIp));
+                } else {
+                    closeActiveConnection();
                 }
             } catch (Exception e) {
-                if (serverRunning && !matchActive) e.printStackTrace();
+                if (serverRunning && !matchActive) {
+                    e.printStackTrace();
+                    closeActiveConnection(); // libera la connessione fallita
+                }
             }
         }
     }

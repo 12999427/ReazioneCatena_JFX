@@ -1,19 +1,22 @@
 package reazionecatena_jfx.reazionecatena_jfx;
 
 import javafx.application.Application;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
 import javafx.stage.Stage;
-
-import java.io.IOException;
+import reazionecatena_jfx.reazionecatena_jfx.controller.SceneManager;
 
 public class HelloApplication extends Application {
+    private SceneManager sceneManager;
+
     @Override
-    public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 320, 240);
-        stage.setTitle("Hello!");
-        stage.setScene(scene);
+    public void start(Stage stage) {
+        sceneManager = new SceneManager(stage);
+        sceneManager.showLobby();
+        stage.setTitle("Reazione a Catena");
         stage.show();
+    }
+
+    @Override
+    public void stop() {
+        sceneManager.shutdown();
     }
 }
